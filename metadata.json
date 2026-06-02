@@ -1,0 +1,6 @@
+{
+  "name": "Our Journey",
+  "description": "An interactive, whimsical storybook game designed to communicate deep feelings, anxiety about financial habits, and the beauty of mutual understanding in a relationship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
